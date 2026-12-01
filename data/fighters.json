@@ -9442,5 +9442,11 @@
     "country": "Unknown",
     "state": null,
     "isDagestani": false
+  },
+  "anvarbek daniyalbekov": {
+    "name": "Anvarbek Daniyalbekov",
+    "country": "Kazakhstan",
+    "state": null,
+    "isDagestani": false
   }
 }
