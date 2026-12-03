@@ -9,16 +9,5 @@
     "isDagestaniB": true,
     "countryA": "Moldova",
     "countryB": "Russia"
-  },
-  {
-    "eventId": "600062700",
-    "eventName": "UFC Fight Night: Adesanya vs Magomedov",
-    "eventDate": "2026-12-05T15:00Z",
-    "fighterA": "Israel Adesanya",
-    "fighterB": "Shara Magomedov",
-    "isDagestaniA": false,
-    "isDagestaniB": true,
-    "countryA": "New Zealand",
-    "countryB": "Russia"
   }
 ]
